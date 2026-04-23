@@ -1,0 +1,12 @@
+#!/bin/sh
+
+# Disable screen blanking
+xset -dpms
+xset s off
+xset s noblank
+
+# Start minimal window manager
+matchbox-window-manager -use_titlebar no &
+
+# Launch your Qt app
+exec /usr/bin/qt -platform xcb
